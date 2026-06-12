@@ -203,6 +203,7 @@
 
 - [Google Apps Script Cheat Sheet](https://github.com/jychri/google-apps-script-cheat-sheet)
 - [Andrew Roberts' Scripts and Snippets](http://www.andrewroberts.net/scripts-and-snippets/)
+- [bulldo.gs Apps Script Snippets](https://github.com/bulldo-gs/apps-script-snippets) Copy-paste snippets for Sheets, Gmail, Drive and Docs
 
 #### 1.7.1.2. Spreadsheets
 
